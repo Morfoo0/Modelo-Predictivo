@@ -1,0 +1,38 @@
+{
+  "target": "tamano",
+  "clases": [
+    "alta",
+    "baja"
+  ],
+  "accuracy_cv": 0.7022,
+  "features": [
+    {
+      "nombre": "ni_0_14",
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 0.366917,
+      "mediana": 0.163366
+    },
+    {
+      "nombre": "jov_15_29",
+      "tipo": "numerica",
+      "min": 0.038462,
+      "max": 0.403377,
+      "mediana": 0.239576
+    },
+    {
+      "nombre": "adu_30_59",
+      "tipo": "numerica",
+      "min": 0.217391,
+      "max": 0.615385,
+      "mediana": 0.406166
+    },
+    {
+      "nombre": "may_60_mas",
+      "tipo": "numerica",
+      "min": 0.062632,
+      "max": 0.690217,
+      "mediana": 0.164525
+    }
+  ]
+}
